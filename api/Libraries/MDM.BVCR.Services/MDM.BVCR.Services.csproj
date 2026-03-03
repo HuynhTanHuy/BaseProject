@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\MDM.BVCR.Core\MDM.BVCR.Core.csproj" />
+		<ProjectReference Include="..\MDM.BVCR.Domain\MDM.BVCR.Domain.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="AutoMapper" Version="13.0.1" />
+	  <PackageReference Include="DocX" Version="5.0.0" />
+	  <PackageReference Include="QRCoder" Version="1.6.0" />
+	  <PackageReference Include="Quartz" Version="3.13.0" />
+	  <PackageReference Include="Quartz.Extensions.DependencyInjection" Version="3.13.0" />
+	  <PackageReference Include="Xceed.Workbooks.NET" Version="3.0.25458.6676" />
+	</ItemGroup>
+
+</Project>
